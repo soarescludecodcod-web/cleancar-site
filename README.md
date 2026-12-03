@@ -38,25 +38,14 @@ assets/img/  (logo, hero-portrait, hero-wide, og, ba1/ba2 before/after)
 A pasta `_fonte/` é material de trabalho (catálogo bruto, imagens originais, script de
 download) e **não precisa** ser enviada.
 
-### Cloudflare Pages (via GitHub)
+### Cloudflare Pages
 
-1. Suba este repositório no GitHub (branch `main`).
-2. Em `dash.cloudflare.com` → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-3. Selecione o repositório `cleancar-site`.
-4. Configuração de build:
-   - **Framework preset:** None
-   - **Build command:** (deixe vazio)
-   - **Build output directory:** `/`
-5. **Save and Deploy**. O site fica em `https://cleancar-site.pages.dev`.
-6. Cada `git push` na branch `main` publica uma nova versão automaticamente.
-7. Para domínio próprio: **Custom domains** → adicione o domínio e siga o DNS indicado.
+O site está publicado em **https://cleancar.pages.dev** (projeto `cleancar` no Cloudflare),
+por upload direto com Wrangler.
 
 `_fonte/` está no `.gitignore`, então não é publicado.
 
 ### Atualizar o site publicado
-
-O site está em **https://cleancar-site.pages.dev** (projeto `cleancar-site` no Cloudflare,
-publicado por upload direto com Wrangler).
 
 Depois de qualquer alteração nos arquivos, rode no PowerShell:
 
@@ -74,6 +63,8 @@ git add -A
 git commit -m "Descricao da alteracao"
 git push
 ```
+
+Subir para o GitHub **não** atualiza o site sozinho: rode o `publicar.ps1` depois do commit.
 
 ## O que editar quando tiver domínio
 

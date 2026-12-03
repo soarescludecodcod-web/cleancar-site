@@ -15,5 +15,5 @@ Copy-Item -LiteralPath (Join-Path $root 'index.html') -Destination $dist
 Copy-Item -LiteralPath (Join-Path $root 'servicos.html') -Destination $dist
 Copy-Item -LiteralPath (Join-Path $root 'assets') -Destination $dist -Recurse
 
-Write-Host "Publicando em https://cleancar-site.pages.dev ..." -ForegroundColor Cyan
-& $wrangler pages deploy $dist --project-name cleancar-site --branch main --commit-dirty=true
+Write-Host "Publicando em https://cleancar.pages.dev ..." -ForegroundColor Cyan
+& $wrangler pages deploy $dist --project-name cleancar --branch main --commit-dirty=true
