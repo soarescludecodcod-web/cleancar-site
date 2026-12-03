@@ -53,6 +53,28 @@ download) e **não precisa** ser enviada.
 
 `_fonte/` está no `.gitignore`, então não é publicado.
 
+### Atualizar o site publicado
+
+O site está em **https://cleancar-site.pages.dev** (projeto `cleancar-site` no Cloudflare,
+publicado por upload direto com Wrangler).
+
+Depois de qualquer alteração nos arquivos, rode no PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\publicar.ps1
+```
+
+O script monta uma pasta limpa (sem `_fonte/`, README ou `.gitignore`) e envia para o
+Cloudflare. Se o login tiver expirado, ele abre o navegador para autorizar de novo.
+
+Para versionar as alterações no GitHub:
+
+```powershell
+git add -A
+git commit -m "Descricao da alteracao"
+git push
+```
+
 ## O que editar quando tiver domínio
 
 Depois de apontar um domínio (ex.: `cleancar.com.br`), ajuste no `<head>` do `index.html` e
