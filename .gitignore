@@ -1,0 +1,12 @@
+# Material de trabalho (catálogo bruto, imagens originais) — não publicar
+_fonte/
+_qa.html
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
