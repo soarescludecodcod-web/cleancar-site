@@ -38,6 +38,21 @@ assets/img/  (logo, hero-portrait, hero-wide, og, ba1/ba2 before/after)
 A pasta `_fonte/` é material de trabalho (catálogo bruto, imagens originais, script de
 download) e **não precisa** ser enviada.
 
+### Cloudflare Pages (via GitHub)
+
+1. Suba este repositório no GitHub (branch `main`).
+2. Em `dash.cloudflare.com` → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+3. Selecione o repositório `cleancar-site`.
+4. Configuração de build:
+   - **Framework preset:** None
+   - **Build command:** (deixe vazio)
+   - **Build output directory:** `/`
+5. **Save and Deploy**. O site fica em `https://cleancar-site.pages.dev`.
+6. Cada `git push` na branch `main` publica uma nova versão automaticamente.
+7. Para domínio próprio: **Custom domains** → adicione o domínio e siga o DNS indicado.
+
+`_fonte/` está no `.gitignore`, então não é publicado.
+
 ## O que editar quando tiver domínio
 
 Depois de apontar um domínio (ex.: `cleancar.com.br`), ajuste no `<head>` do `index.html` e
